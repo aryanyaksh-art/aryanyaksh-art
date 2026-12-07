@@ -73,12 +73,14 @@ Do community LLM fine-tunes beat their base model, or just memorize the benchmar
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aryanyaksh-art&show_icons=true&hide_title=true&hide_border=true&theme=radical&bg_color=0b1026&title_color=A78BFA&icon_color=7c3aed&text_color=c9d1d9" alt="github stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyaksh-art&layout=compact&hide_border=true&theme=radical&bg_color=0b1026&title_color=A78BFA&text_color=c9d1d9" alt="top langs" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyaksh-art&hide_border=true&theme=radical&background=0b1026&ring=7c3aed&fire=A78BFA&currStreakLabel=A78BFA" alt="streak stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyaksh-art&hide_border=true&theme=radical&background=0b1026&ring=7c3aed&fire=A78BFA&currStreakLabel=A78BFA" alt="streak stats" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/output/profile-3d-contrib/profile-night-rainbow.svg" />
+  <img src="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/output/profile-3d-contrib/profile-season-animate.svg" alt="3D contribution skyline" width="90%" />
+</picture>
 </p>
 
 ---
