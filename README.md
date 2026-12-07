@@ -3,7 +3,7 @@
 <h1 align="center">Hi there, I'm Aryan Yaksh 🚀</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Space+%2B+AI+%2B+software;Autonomous+landing+simulations;Cosmology+vs+real+Planck+data;LLM+fine-tune+evals" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Space+%2B+AI+%2B+software;Autonomous+landing+simulations;Mars+rover+arm+%2B+vision;Cosmology+vs+real+Planck+data;LLM+fine-tune+evals" alt="typing" />
 </p>
 
 <p align="center">
@@ -23,25 +23,38 @@ I build the software that gets spacecraft down safely and check it against what 
 ### 🌑 [touch_down](https://github.com/aryanyaksh-art/touch_down)
 Rebuilding OSIRIS-REx's autonomous landing system in simulation, with my own dataset, hazard-detection AI and navigation, then validating against NASA's published results.
 
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-312e81?style=flat-square)
+
 </td>
 <td width="50%" valign="top">
 
-### 🌌 [cmb-peak-height-cdm-sensitivity](https://github.com/aryanyaksh-art/cmb-peak-height-cdm-sensitivity)
-Reproducing the CMB acoustic-peak and dark-matter-density relationship with the CLASS Boltzmann code, validated against Planck 2018.
+### 🦾 [mars-arm](https://github.com/aryanyaksh-art/mars-arm)
+A 4-servo robotic arm that finds and picks up a rock sample with a camera, operated across a simulated Mars comms delay. Firmware, vision and ground station, tested end to end in simulation.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 [did-it-even-learn](https://github.com/aryanyaksh-art/did-it-even-learn)
-Do community LLM fine-tunes beat their base model, or just memorize the benchmark? Contamination-controlled study across hundreds of matched pairs.
+### 🌌 [cmb-peak-height-cdm-sensitivity](https://github.com/aryanyaksh-art/cmb-peak-height-cdm-sensitivity)
+Reproducing the CMB acoustic-peak and dark-matter-density relationship with the CLASS Boltzmann code, validated against Planck 2018.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Cosmology](https://img.shields.io/badge/-CLASS%20%2F%20Cosmology-312e81?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧬 [drug-match](https://github.com/aryanyaksh-art/drug-match)
-Finds already-approved drugs that could treat diseases with no good treatment, and shows the drug → gene → disease path behind each suggestion.
+### 🤖 [did-it-even-learn](https://github.com/aryanyaksh-art/did-it-even-learn)
+Do community LLM fine-tunes beat their base model, or just memorize the benchmark? Contamination-controlled study across hundreds of matched pairs.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LLM Eval](https://img.shields.io/badge/-LLM%20Eval-312e81?style=flat-square)
 
 </td>
 </tr>
@@ -49,18 +62,23 @@ Finds already-approved drugs that could treat diseases with no good treatment, a
 
 ---
 
-## 📡 Currently Working On
-
-- 🌑 Validating a simulated OSIRIS-REx landing against NASA's published results
-- 🌌 Checking cosmology results against real Planck 2018 data
-- 🤖 Finding out which LLM fine-tunes really learn something new
-
----
-
 ## 🧰 Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,jupyter,git,github,vscode,vercel&theme=dark" alt="tech stack" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aryanyaksh-art&show_icons=true&hide_title=true&hide_border=true&theme=radical&bg_color=0b1026&title_color=A78BFA&icon_color=7c3aed&text_color=c9d1d9" alt="github stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyaksh-art&layout=compact&hide_border=true&theme=radical&bg_color=0b1026&title_color=A78BFA&text_color=c9d1d9" alt="top langs" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyaksh-art&hide_border=true&theme=radical&background=0b1026&ring=7c3aed&fire=A78BFA&currStreakLabel=A78BFA" alt="streak stats" />
 </p>
 
 ---
