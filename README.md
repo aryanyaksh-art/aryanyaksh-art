@@ -114,8 +114,8 @@ I'm always open to collaborating on interesting projects or talking space and re
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/output/dist/github-contribution-grid-snake-dark.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/output/dist/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/snake/dist/github-contribution-grid-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/aryanyaksh-art/aryanyaksh-art/snake/dist/github-contribution-grid-snake.svg" />
 </picture>
 </div>
 

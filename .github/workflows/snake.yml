@@ -28,6 +28,6 @@ jobs:
       - uses: actions-js/push@master
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          branch: output
+          branch: snake
           directory: dist
           force: true
