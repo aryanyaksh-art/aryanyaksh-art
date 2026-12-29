@@ -18,7 +18,7 @@ Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-li
 
 <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/banner.svg" width="100%" alt="Laser Link: data in the time between laser flashes" /></a>
 
-A laser data link for under $150 that puts the message in **the time between flashes**. In simulation it sends data **48% faster than on-off keying**, the ordinary way, using more light per bit. It repairs lost flashes and picks its own speed. Next up: building it with a real laser.
+A laser data link for under $150 that puts the message in **the time between flashes**. In simulation it sends data **up to 79% faster than on-off keying**, the ordinary way, using more light per bit. It repairs lost flashes and picks its own speed. Next up: building it with a real laser.
 
 <p align="center">
   <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/demo.gif" width="80%" alt="A picture arriving block by block over a simulated laser beam" /></a><br>
