@@ -3,18 +3,36 @@
 <h1 align="center">Hi there, I'm Aryan Yaksh 🚀</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Space+%2B+AI+%2B+software;Autonomous+landing+simulations;Mars+rover+arm+%2B+vision;Cosmology+vs+real+Planck+data;LLM+fine-tune+evals" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Space+%2B+AI+%2B+software;Sending+data+with+laser+flashes;Autonomous+landing+simulations;Mars+rover+arm+%2B+vision;Cosmology+vs+real+Planck+data;LLM+fine-tune+evals" alt="typing" />
 </p>
 
 <p align="center">
   <b>📍 Greater Toronto Area</b> | <b>🛰️ Independent researcher and builder</b>
 </p>
 
-I build the software that gets spacecraft down safely and check it against what NASA and ESA actually measured. Right now I'm rebuilding OSIRIS-REx's autonomous landing system from scratch (hazard-detection AI, navigation and a replay site) and reproducing Planck's cosmic microwave background results with the CLASS code. Space is the mission, and AI is the toolkit I use to get there.
+Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-link)**, a laser data link for under $150, inspired by how spacecraft send data to Earth. I also build the software that gets spacecraft down safely and check it against what NASA and ESA actually measured: I'm rebuilding OSIRIS-REx's autonomous landing system from scratch (hazard-detection AI, navigation and a replay site) and reproducing Planck's cosmic microwave background results with the CLASS code. Space is the mission, and AI is the toolkit I use to get there.
 
 ---
 
-## 🛰️ Featured Projects
+## 🔴 Main Project: [Laser Link](https://github.com/aryanyaksh-art/laser-link)
+
+<a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/banner.svg" width="100%" alt="Laser Link: data in the time between laser flashes" /></a>
+
+A laser data link for under $150 that puts the message in **the time between flashes**. In simulation it sends data **48% faster than on-off keying**, the ordinary way, using more light per bit. It repairs lost flashes and picks its own speed. Next up: building it with a real laser.
+
+<p align="center">
+  <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/demo.gif" width="80%" alt="A picture arriving block by block over a simulated laser beam" /></a><br>
+  <sub>A picture arriving over a simulated beam that loses 2% of its flashes</sub>
+</p>
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Raspberry Pi Pico](https://img.shields.io/badge/-Raspberry%20Pi%20Pico-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![MicroPython](https://img.shields.io/badge/-MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white)
+![Optical Communication](https://img.shields.io/badge/-Optical%20Communication-312e81?style=flat-square)
+
+---
+
+## 🛰️ More Projects
 
 <table>
 <tr>
