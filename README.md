@@ -14,7 +14,7 @@ Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-li
 
 ---
 
-## 🔴 Main Project: [Laser Link](https://github.com/aryanyaksh-art/laser-link)
+## ✨ Cool Spotlight: [Laser Link](https://github.com/aryanyaksh-art/laser-link)
 
 <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/banner.svg" width="100%" alt="Laser Link: data in the time between laser flashes" /></a>
 
