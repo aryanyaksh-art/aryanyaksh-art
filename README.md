@@ -16,12 +16,12 @@ Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-li
 
 ## ✨ Cool Spotlight: [Laser Link](https://github.com/aryanyaksh-art/laser-link)
 
-<a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/banner.svg" width="100%" alt="Laser Link: data in the timing of laser flashes" /></a>
+<a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/banner.svg" width="100%" alt="Laser Link: data in the timing of laser flashes" /></a>
 
 A laser data link for under $150 that puts the message in **the timing of its flashes**. In simulation it sends data **3 times as fast as on-off keying**, the ordinary way, using more light per bit. It repairs lost flashes and picks its own speed. Next up: building it with a real laser.
 
 <p align="center">
-  <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/demo.gif" width="80%" alt="A picture arriving block by block over a simulated laser beam" /></a><br>
+  <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/demo.gif" width="80%" alt="A picture arriving block by block over a simulated laser beam" /></a><br>
   <sub>A picture arriving over a simulated beam that loses 2% of its flashes</sub>
 </p>
 
