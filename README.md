@@ -10,7 +10,7 @@
   <b>📍 Greater Toronto Area</b> | <b>🛰️ Independent researcher and builder</b>
 </p>
 
-Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-link)**, a laser data link for under $150, inspired by how spacecraft send data to Earth. I also build the software that gets spacecraft down safely and check it against what NASA and ESA actually measured: I'm rebuilding OSIRIS-REx's autonomous landing system from scratch (hazard-detection AI, navigation and a replay site) and reproducing Planck's cosmic microwave background results with the CLASS code. Space is the mission, and AI is the toolkit I use to get there.
+Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-link)**, which sends data with a laser, inspired by how spacecraft talk to Earth. I'm also rebuilding OSIRIS-REx's autonomous asteroid landing from scratch, and reproducing Planck's cosmic microwave background results with the CLASS code. Space is the mission, and AI is the toolkit I use to get there.
 
 ---
 
@@ -18,12 +18,13 @@ Right now I'm building **[Laser Link](https://github.com/aryanyaksh-art/laser-li
 
 <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/banner.svg" width="100%" alt="Laser Link: data in the timing of laser flashes" /></a>
 
-A laser data link for under $150 that puts the message in **the timing of its flashes**. On a real laser it reached **334 kbit/s, 3.8 times as fast as on-off keying**, the ordinary way. It repairs lost flashes and picks its own speed. Next up: two Picos, one sending and one receiving.
+A laser data link for under $150 that puts the message in **the timing of its flashes**. It works on a real laser, and it's **3.8 times as fast as on-off keying**, the ordinary way. Next up: two Picos, one sending and one receiving.
 
-<p align="center">
-  <a href="https://github.com/aryanyaksh-art/laser-link"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/demo.gif" width="80%" alt="A picture arriving block by block over a simulated laser beam" /></a><br>
-  <sub>A picture arriving over a simulated beam that loses 2% of its flashes</sub>
-</p>
+<a href="https://github.com/aryanyaksh-art/laser-link#results"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/numbers.svg" width="100%" alt="3.8 times as fast as on-off keying. 334 kbit/s on a real laser. 850 of 850 blocks arrived, none wrong. About $144 CAD for the parts, with spares." /></a>
+
+<a href="https://github.com/aryanyaksh-art/laser-link#results"><img src="https://raw.githubusercontent.com/aryanyaksh-art/laser-link/main/docs/images/speeds.svg" width="100%" alt="Speed on the real laser: on-off keying 89, gap code 136, edge code 200 and 334 kbit/s" /></a>
+
+<p align="center"><sub>Measured on the real laser over a few cm</sub></p>
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Raspberry Pi Pico](https://img.shields.io/badge/-Raspberry%20Pi%20Pico-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
@@ -83,7 +84,7 @@ Do community LLM fine-tunes beat their base model, or just memorize the benchmar
 ## 🧰 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,jupyter,git,github,vscode,vercel&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,raspberrypi,arduino,git,github,vscode,vercel&theme=dark" alt="tech stack" />
 </p>
 
 ---
@@ -108,6 +109,8 @@ Do community LLM fine-tunes beat their base model, or just memorize the benchmar
 I'm always open to collaborating on interesting projects or talking space and research.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aryan.yaks/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aryanyaksh)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aryanyaksh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryan-yaksh/)
 
 ---
